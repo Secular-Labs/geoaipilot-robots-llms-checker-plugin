@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "geoaipilot-robots-llms-checker": { "type": "http", "url": "https://robots.geoaipilot.com/mcp" }
+  }
+}

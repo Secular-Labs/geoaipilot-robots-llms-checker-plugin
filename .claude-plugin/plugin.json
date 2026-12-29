@@ -1,0 +1,15 @@
+{
+  "name": "geoaipilot-robots-llms-checker",
+  "displayName": "robots.txt and llms.txt Checker by GEOAIPilot",
+  "version": "1.0.0",
+  "description": "See which AI and search crawlers a website lets in and which rule blocks them, then draft, test and correct its robots.txt and llms.txt files.",
+  "author": { "name": "GEOAIPilot by Secular Labs", "url": "https://geoaipilot.com" },
+  "homepage": "https://geoaipilot.com/connectors/robots-llms-checker",
+  "repository": "https://github.com/Secular-Labs/geoaipilot-robots-llms-checker-plugin",
+  "license": "MIT",
+  "keywords": ["robots-txt", "llms-txt", "ai-crawlers", "seo", "geo"],
+  "documentationUrl": "https://geoaipilot.com/connectors/robots-llms-checker",
+  "supportUrl": "https://geoaipilot.com/contact#support",
+  "privacyPolicyUrl": "https://geoaipilot.com/privacy#robots-llms-checker",
+  "termsOfServiceUrl": "https://geoaipilot.com/terms"
+}
