@@ -23,6 +23,6 @@ It edits your files only after you agree to each change, and it never publishes 
 
 - robots.txt is a request to crawlers. It does not block one that ignores it.
 - The checks read public pages only, and do not show how often AI assistants mention a website.
-- llms.txt is optional, and few services say they read it.
+- Few services say they read llms.txt.
 
 Built by GEOAIPilot, Secular Labs, India.
